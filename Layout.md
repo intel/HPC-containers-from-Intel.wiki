@@ -15,7 +15,6 @@ Get a single file based [Singularity](http://singularity.lbl.gov/) container ima
 
 6. [NAMD](https://github.com/intel/Intel-HPC-Container/blob/master/containers/namd/README.md)
 
-
 # 3. CSPs setup guide 
 
-### Intel HPC containers on Google cloud Engine
+### [Intel HPC containers on Google cloud Engine](https://github.com/intel/Intel-HPC-Container/wiki/Intel-Container-on-GEC)
