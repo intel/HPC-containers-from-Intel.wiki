@@ -11,7 +11,6 @@ After you navigate and login to your console.cloud.google.com:
  
 3. Download and install elasticluster:
 
-         $ git config --global http.proxy http://proxy.jf.intel.com:911 
          $ git clone https://github.com/gc3-uzh-ch/elasticluster.git
          $ cd elasticluster/
          $ pip install --upgrade pip
