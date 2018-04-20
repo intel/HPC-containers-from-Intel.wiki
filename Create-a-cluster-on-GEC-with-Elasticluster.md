@@ -25,7 +25,7 @@ After you navigate and login to your console.cloud.google.com:
 Here is an example of a config file that create a cluster with 4 n1-standard-96 (Intel SKL) :
 [elasticluster.config](https://github.com/intel/Intel-HPC-Container/blob/master/elasticluster.config)
 
- Find more examples (here)[http://gc3-uzh-ch.github.io/elasticluster/]
+ Find more examples [here](http://gc3-uzh-ch.github.io/elasticluster/)
 
 #### PS:  It is recommended to create a costume image then use it to create your cluster by providing its link in the image_id inside your ~/.elasticluster.config. 
 
