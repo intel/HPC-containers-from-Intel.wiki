@@ -2,7 +2,7 @@ They are multiple ways to create a traditional HPC cluster on a Cloud providers.
 
 After you navigate and login to your console.cloud.google.com:
 
-1. Create and start a tiny VM on GCE 
+1. Create and start a tiny VM on GCP
 2. In your tiny VM, create a conda environment and install dependencies:
 
          $ conda create -n elasticluster python=2.7
