@@ -24,7 +24,7 @@ After you navigate and login to your console.cloud.google.com:
   Edit the ~/.elasticluster/config file as appropriate to create a cluster. 
  
 Here is an example of a config file that create a cluster with 4 n1-standard-96 (Intel SKL) :
-[elasticluster.config](https://github.com/intel/Intel-HPC-Container/blob/master/elasticluster.config)
+[elasticluster.gcp.config](https://github.com/intel/Intel-HPC-Container/blob/master/elasticluster.gcp.config)
 
  Find more examples [here](http://gc3-uzh-ch.github.io/elasticluster/)
 
