@@ -1,5 +1,7 @@
 They are multiple ways to create a traditional HPC cluster on a Cloud providers. In this example, we are using [Elasticluster](https://github.com/gc3-uzh-ch/elasticluster) 
 
+> Note, if you are going to use Elasticluster, you must install it in your "gold image" that you will use in your image_id or use an Intel customized image
+
 After you navigate and login to your console.cloud.google.com:
 
 1. Create and start a tiny VM on GCP
