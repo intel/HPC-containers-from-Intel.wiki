@@ -2,10 +2,10 @@ They are multiple ways to create a traditional HPC cluster on a Cloud providers.
 
 > Note, if you are going to use Elasticluster, you must install it in your "gold image" that you will use in your image_id or use an Intel customized image
 
-After you navigate and login to your console.cloud.google.com:
+After you navigate and login to your https://aws.amazon.com/ :
 
-1. Create and start a tiny VM on GCE 
-2. In your tiny VM, create a conda environment and install dependencies:
+1. Create and start a tiny AMI on AWS 
+2. In your tiny AMI, create a conda environment and install dependencies:
 
          $ conda create -n elasticluster python=2.7
          $ source activate elasticluster
@@ -23,8 +23,8 @@ After you navigate and login to your console.cloud.google.com:
    
   Edit the ~/.elasticluster/config file as appropriate to create a cluster. 
  
-Here is an example of a config file that create a cluster with 4 n1-standard-96 (Intel SKL) :
-[elasticluster.config](https://github.com/intel/Intel-HPC-Container/blob/master/elasticluster.config)
+Here is an example of a config file that create a cluster with 4 c5.xlarge (Intel SKL) :
+[elasticluster.aws.config](https://github.com/intel/Intel-HPC-Container/blob/master/elasticluster.aws.config)
 
  Find more examples [here](http://gc3-uzh-ch.github.io/elasticluster/)
 
